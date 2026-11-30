@@ -25,5 +25,14 @@
     "file": "2026-11-23-amazon-buybox-platform-guided-search.mp3",
     "bytes": 10336727,
     "duration_s": 1292.0
+  },
+  {
+    "slug": "2026-11-30-power-plant-merger-efficiencies",
+    "title": "Do mergers create efficiencies? Evidence from power plants (Demirer & Karaduman, JPE 2026)",
+    "description": "Using hourly data on US fossil-fuel generators, the authors find that acquired units become about two percent more fuel efficient on average, about five percent when the direct owner changes and not detectably when only the parent changes. What that says about the efficiency side of the Williamson trade-off, and what it leaves open about prices.\n\nPaper: Demirer, M. and Karaduman, \u00d6. (2026). Do Mergers and Acquisitions Improve Efficiency? Evidence from Power Plants. Journal of Political Economy 134(8), 2262-2312. DOI 10.1086/740222.\n\nLink: https://doi.org/10.1086/740222\n\nSources the script was based on: the authors' open version dated June 22, 2025 on Mert Demirer's website (main text, references and online appendix), read in full as automatically extracted text by an AI research helper whose detailed notes the script was written from; plus the abstract and bibliographic details on the journal page. The published article text, its web appendix and the replication package were not read.\n\nCaveats: Estimates come from the June 2025 version and may differ from the published article, whose abstract reports the same headline figures. The pooled all-acquisitions estimate is smaller and often imprecise in several appendix robustness tables. The mapping of controls to columns in the main table was inferred from the extracted text, and one robustness table has headers and notes that disagree. The sample construction counts did not add up in the extracted text. The text describes the manager-qualification comparison group and the number of matched controls inconsistently. Figures were not viewed, only their captions and the surrounding text. The paper estimates no price, markup or consumer welfare effect. Remarks about mean reversion, netting out control trends, portfolio withholding, pass-through and the cost arithmetic are the hosts' commentary, not results in the paper.\n\nAI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.",
+    "pub_date": "2026-11-30T07:00:00",
+    "file": "2026-11-30-power-plant-merger-efficiencies.mp3",
+    "bytes": 10094956,
+    "duration_s": 1261.79
   }
 ]
