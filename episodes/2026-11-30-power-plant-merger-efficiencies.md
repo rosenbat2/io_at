@@ -1,7 +1,7 @@
 ---
 title: Do mergers create efficiencies? Evidence from power plants (Demirer & Karaduman, JPE 2026)
 date: 2026-11-30
-status: draft
+status: ready
 paper: Demirer, M. and Karaduman, Ö. (2026). Do Mergers and Acquisitions Improve Efficiency? Evidence from Power Plants. Journal of Political Economy 134(8), 2262-2312. DOI 10.1086/740222.
 link: https://doi.org/10.1086/740222
 sources_read: the authors' open version dated June 22, 2025 on Mert Demirer's website (main text, references and online appendix), read in full as automatically extracted text by an AI research helper whose detailed notes the script was written from; plus the abstract and bibliographic details on the journal page. The published article text, its web appendix and the replication package were not read.
