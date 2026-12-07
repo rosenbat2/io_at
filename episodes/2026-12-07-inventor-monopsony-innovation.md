@@ -1,7 +1,7 @@
 ---
 title: Does monopsony over inventors slow growth? Lehr (Econometrica, forthcoming)
 date: 2026-12-07
-status: draft
+status: ready
 paper: Lehr, N. H. (forthcoming). Does Monopsony Matter for Innovation? Econometrica, forthcoming (listed on the Econometric Society's forthcoming papers page; the manuscript read is marked Submitted to Econometrica).
 link: https://www.econometricsociety.org/publications/econometrica/forthcoming-papers/0000/00/00/Does-Monopsony-Matter-for-Innovation/file/23856-3.pdf
 sources_read: the open manuscript PDF on the Econometric Society's forthcoming-papers page, marked Submitted to Econometrica and undated (main text, appendices A and B, and most of the references; the last few lines of the reference list were cut off), read as automatically extracted text in three focused passes; the journal's final published version, the online supplement and the replication files were not read
