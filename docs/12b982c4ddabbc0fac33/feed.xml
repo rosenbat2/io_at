@@ -13,6 +13,37 @@
     <itunes:category text="Science" />
     <itunes:image href="https://rosenbat2.github.io/io_at/12b982c4ddabbc0fac33/cover.jpg" />
     <item>
+      <title>Does monopsony over inventors slow growth? Lehr (Econometrica, forthcoming)</title>
+      <description>A structural study of whether employers' wage-setting power over corporate inventors lowers U.S. innovation and growth. Instrumental-variables estimates say larger firms face a much less elastic supply of inventors, and a calibrated growth model turns that into a growth loss of about a tenth of a percentage point a year and a welfare loss of about eight percent.
+
+Paper: Lehr, N. H. (forthcoming). Does Monopsony Matter for Innovation? Econometrica, forthcoming (listed on the Econometric Society's forthcoming papers page; the manuscript read is marked Submitted to Econometrica).
+
+Link: https://www.econometricsociety.org/publications/econometrica/forthcoming-papers/0000/00/00/Does-Monopsony-Matter-for-Innovation/file/23856-3.pdf
+
+Sources the script was based on: the open manuscript PDF on the Econometric Society's forthcoming-papers page, marked Submitted to Econometrica and undated (main text, appendices A and B, and most of the references; the last few lines of the reference list were cut off), read as automatically extracted text in three focused passes; the journal's final published version, the online supplement and the replication files were not read
+
+Caveats: Figures come from the undated submitted manuscript and may differ from the final published version. The extraction showed small inconsistencies, so counts and some table values are given approximately: the text says 810 firms while a table says 811, the roughly 17,200 firm-year sample differs from the 12,729 observations used in the main regression, the sample filters are described differently in the text and the appendix, and the table notes mention different fixed effects than the text. Inventor wages are proxied by R&amp;D spending per inventor and inventor counts come only from patents. The elasticity is estimated at the firm level with a stock-return instrument. The welfare number is model-based, and the paper's own alternative calibrations span roughly four to sixteen percent. The paper does not itself analyze merger review or noncompetes beyond mentions in the introduction; remarks about antitrust practice, the instrument's timing and the size of confidence intervals are the hosts' commentary, not results in the paper. Figures and a few garbled formulas in the extracted text were not verified.
+
+AI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.</description>
+      <itunes:summary>A structural study of whether employers' wage-setting power over corporate inventors lowers U.S. innovation and growth. Instrumental-variables estimates say larger firms face a much less elastic supply of inventors, and a calibrated growth model turns that into a growth loss of about a tenth of a percentage point a year and a welfare loss of about eight percent.
+
+Paper: Lehr, N. H. (forthcoming). Does Monopsony Matter for Innovation? Econometrica, forthcoming (listed on the Econometric Society's forthcoming papers page; the manuscript read is marked Submitted to Econometrica).
+
+Link: https://www.econometricsociety.org/publications/econometrica/forthcoming-papers/0000/00/00/Does-Monopsony-Matter-for-Innovation/file/23856-3.pdf
+
+Sources the script was based on: the open manuscript PDF on the Econometric Society's forthcoming-papers page, marked Submitted to Econometrica and undated (main text, appendices A and B, and most of the references; the last few lines of the reference list were cut off), read as automatically extracted text in three focused passes; the journal's final published version, the online supplement and the replication files were not read
+
+Caveats: Figures come from the undated submitted manuscript and may differ from the final published version. The extraction showed small inconsistencies, so counts and some table values are given approximately: the text says 810 firms while a table says 811, the roughly 17,200 firm-year sample differs from the 12,729 observations used in the main regression, the sample filters are described differently in the text and the appendix, and the table notes mention different fixed effects than the text. Inventor wages are proxied by R&amp;D spending per inventor and inventor counts come only from patents. The elasticity is estimated at the firm level with a stock-return instrument. The welfare number is model-based, and the paper's own alternative calibrations span roughly four to sixteen percent. The paper does not itself analyze merger review or noncompetes beyond mentions in the introduction; remarks about antitrust practice, the instrument's timing and the size of confidence intervals are the hosts' commentary, not results in the paper. Figures and a few garbled formulas in the extracted text were not verified.
+
+AI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.</itunes:summary>
+      <guid isPermaLink="false">2026-12-07-inventor-monopsony-innovation</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://rosenbat2.github.io/io_at/12b982c4ddabbc0fac33/audio/2026-12-07-inventor-monopsony-innovation.mp3" length="9911039" type="audio/mpeg" />
+      <itunes:duration>1239</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Do mergers create efficiencies? Evidence from power plants (Demirer &amp; Karaduman, JPE 2026)</title>
       <description>Using hourly data on US fossil-fuel generators, the authors find that acquired units become about two percent more fuel efficient on average, about five percent when the direct owner changes and not detectably when only the parent changes. What that says about the efficiency side of the Williamson trade-off, and what it leaves open about prices.
 

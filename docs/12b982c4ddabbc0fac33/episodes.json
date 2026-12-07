@@ -34,5 +34,14 @@
     "file": "2026-11-30-power-plant-merger-efficiencies.mp3",
     "bytes": 10094956,
     "duration_s": 1261.79
+  },
+  {
+    "slug": "2026-12-07-inventor-monopsony-innovation",
+    "title": "Does monopsony over inventors slow growth? Lehr (Econometrica, forthcoming)",
+    "description": "A structural study of whether employers' wage-setting power over corporate inventors lowers U.S. innovation and growth. Instrumental-variables estimates say larger firms face a much less elastic supply of inventors, and a calibrated growth model turns that into a growth loss of about a tenth of a percentage point a year and a welfare loss of about eight percent.\n\nPaper: Lehr, N. H. (forthcoming). Does Monopsony Matter for Innovation? Econometrica, forthcoming (listed on the Econometric Society's forthcoming papers page; the manuscript read is marked Submitted to Econometrica).\n\nLink: https://www.econometricsociety.org/publications/econometrica/forthcoming-papers/0000/00/00/Does-Monopsony-Matter-for-Innovation/file/23856-3.pdf\n\nSources the script was based on: the open manuscript PDF on the Econometric Society's forthcoming-papers page, marked Submitted to Econometrica and undated (main text, appendices A and B, and most of the references; the last few lines of the reference list were cut off), read as automatically extracted text in three focused passes; the journal's final published version, the online supplement and the replication files were not read\n\nCaveats: Figures come from the undated submitted manuscript and may differ from the final published version. The extraction showed small inconsistencies, so counts and some table values are given approximately: the text says 810 firms while a table says 811, the roughly 17,200 firm-year sample differs from the 12,729 observations used in the main regression, the sample filters are described differently in the text and the appendix, and the table notes mention different fixed effects than the text. Inventor wages are proxied by R&D spending per inventor and inventor counts come only from patents. The elasticity is estimated at the firm level with a stock-return instrument. The welfare number is model-based, and the paper's own alternative calibrations span roughly four to sixteen percent. The paper does not itself analyze merger review or noncompetes beyond mentions in the introduction; remarks about antitrust practice, the instrument's timing and the size of confidence intervals are the hosts' commentary, not results in the paper. Figures and a few garbled formulas in the extracted text were not verified.\n\nAI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.",
+    "pub_date": "2026-12-07T07:00:00",
+    "file": "2026-12-07-inventor-monopsony-innovation.mp3",
+    "bytes": 9911039,
+    "duration_s": 1238.78
   }
 ]
