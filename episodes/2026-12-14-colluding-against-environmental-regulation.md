@@ -1,7 +1,7 @@
 ---
 title: Did German carmakers collude on pollution? Alé-Chilet, Chen, Li & Reynaert (REStud 2026)
 date: 2026-12-14
-status: draft
+status: ready
 paper: Alé-Chilet, J., Chen, C., Li, J., and Reynaert, M. (2026). Colluding Against Environmental Regulation. Review of Economic Studies 93(1), 35-71. DOI 10.1093/restud/rdaf024.
 link: https://doi.org/10.1093/restud/rdaf024
 sources_read: the open MIT CEEPR working paper WP 2022-002 (posted January 2022, an October 2021 draft per its text), essentially complete including conclusion, references and appendices A1 to A5, read in two passes through an automated extraction tool that returned detailed summaries of the text rather than the raw text; plus the published abstract and bibliographic details from the RePEc listing. The published REStud article was not read.
