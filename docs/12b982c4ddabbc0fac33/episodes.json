@@ -43,5 +43,14 @@
     "file": "2026-12-07-inventor-monopsony-innovation.mp3",
     "bytes": 9911039,
     "duration_s": 1238.78
+  },
+  {
+    "slug": "2026-12-14-colluding-against-environmental-regulation",
+    "title": "Did German carmakers collude on pollution? Al\u00e9-Chilet, Chen, Li & Reynaert (REStud 2026)",
+    "description": "Three German carmakers coordinated on smaller exhaust-fluid tanks, which let each of them weaken its NOx control. The authors build a model of how colluding lowers expected penalties under imperfect monitoring, estimate it with European car-market data, and find that the collusion raised producer and buyer surplus but cost society billions of euros in health damage.\n\nPaper: Al\u00e9-Chilet, J., Chen, C., Li, J., and Reynaert, M. (2026). Colluding Against Environmental Regulation. Review of Economic Studies 93(1), 35-71. DOI 10.1093/restud/rdaf024.\n\nLink: https://doi.org/10.1093/restud/rdaf024\n\nSources the script was based on: the open MIT CEEPR working paper WP 2022-002 (posted January 2022, an October 2021 draft per its text), essentially complete including conclusion, references and appendices A1 to A5, read in two passes through an automated extraction tool that returned detailed summaries of the text rather than the raw text; plus the published abstract and bibliographic details from the RePEc listing. The published REStud article was not read.\n\nCaveats: Every figure comes from the 2022 working-paper version, and the published abstract reports a different welfare range (roughly one point six to five point six billion euros, against the working paper's roughly zero point eight to four point four), so the published numbers differ. The extraction showed small inconsistencies in the working paper: the scenario three welfare entries do not add up exactly, a sentence about lambda and a lower bound looks garbled, the text cites an undiscounted fine total of two point seven billion that I could not reconcile with the 875 million euro figure, and a couple of trunk-space percentages in the text do not appear in the appendix table. Figures and tables were not viewed directly. The paper studies one case, cannot separate its three mechanisms, observes no non-collusive benchmark, counts only fine-particulate health damage from NOx, and says it does not discuss the legality of the firms' conduct. Remarks about antitrust law, the welfare standard and enforcement design are the hosts' commentary, not results in the paper.\n\nAI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.",
+    "pub_date": "2026-12-14T07:00:00",
+    "file": "2026-12-14-colluding-against-environmental-regulation.mp3",
+    "bytes": 8833763,
+    "duration_s": 1104.12
   }
 ]
