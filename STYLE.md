@@ -8,8 +8,8 @@ radio. Two economists who both know industrial organization, one of whom has rea
 - **THEO** is the sharp co-host. Asks the identification questions a referee would ask, pushes on magnitudes, external
   validity, and what a practitioner (agency economist, merger-review lawyer) should take away.
 
-## Length and structure (target about 20 min = about 3,000 spoken words at 150 wpm)
-Re-calibrate `words_per_minute` in config.json after the first real episode (measure actual minutes / words).
+## Length and structure (target about 15 min = about 2,400 spoken words; measured pace is about 159 wpm, so lint at 150 wpm will show about 16 min)
+Keep each section tight to fit the shorter length: a 30-second cold open, one or two threats rather than a long list, and a short close. Re-calibrate `words_per_minute` in config.json after the first real episode (measure actual minutes / words).
 1. Cold open: the question and why anyone cares (30-60 s).
 2. Setting and data. What is observed, what is not.
 3. Empirical strategy. The counterfactual, and what has to be true for it to hold.
