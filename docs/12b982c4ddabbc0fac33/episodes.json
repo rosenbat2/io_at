@@ -52,5 +52,14 @@
     "file": "2026-12-14-colluding-against-environmental-regulation.mp3",
     "bytes": 8833763,
     "duration_s": 1104.12
+  },
+  {
+    "slug": "2026-12-21-negotiated-prices-brick-market",
+    "title": "Do negotiated prices tame market power? Evidence from UK bricks (Beckert, Smith & Takahashi, REStud 2026)",
+    "description": "In many intermediate-goods markets buyers negotiate prices one project at a time. The authors build and estimate a discrete-choice model of such markets using UK brick transactions, and find that negotiation lowers average markups and merger effects relative to uniform pricing, while making outcomes much more unequal across buyers.\n\nPaper: Beckert, W., Smith, H., and Takahashi, Y. (2026). Competition in a Spatially-Differentiated Product Market with Negotiated Prices. Review of Economic Studies, accepted and published online June 2026 (volume and issue not seen). DOI 10.1093/restud/rdag064.\n\nLink: https://doi.org/10.1093/restud/rdag064\n\nSources the script was based on: the open CEPR Discussion Paper 15379 (first posted October 2020, version 3 of 31 August 2021), main text, conclusion, references and appendices A to C, read as automatically extracted text through an AI helper that returned detailed summaries in several focused passes rather than the raw text, so some table values may be garbled; plus the journal's accepted-paper page for the abstract and bibliographic details. The published REStud article and its online appendix were not read.\n\nCaveats: Every figure comes from the 2021 working-paper version and may differ from the published article, though the published abstract describes the same qualitative findings. The extraction showed small inconsistencies, so numbers are given approximately: the mean transport cost appears as about twenty three point seven in the text and twenty three point nine in a table, a printed log-likelihood for the take-it-or-leave-it model looks like a typo, and the currency symbol was garbled in some extracted tables so I assume pounds sterling throughout, the table labels for the two hypothetical mergers do not obviously match the introduction's description of merging the two largest firms. The model assumes complete information, single-sourcing buyers, independent projects, no capacity constraints and exogenous project location and quantity. Costs and bargaining skill are identified by the model, not observed. The data are one market in 2003 to 2006 and the paper does not test its merger predictions against an actual merger outcome. Remarks about merger review practice and about how this compares with other bargaining models are the hosts' commentary, not results in the paper.\n\nAI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.",
+    "pub_date": "2026-12-21T07:00:00",
+    "file": "2026-12-21-negotiated-prices-brick-market.mp3",
+    "bytes": 6771150,
+    "duration_s": 846.31
   }
 ]
