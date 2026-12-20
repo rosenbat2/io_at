@@ -1,7 +1,7 @@
 ---
 title: Do negotiated prices tame market power? Evidence from UK bricks (Beckert, Smith & Takahashi, REStud 2026)
 date: 2026-12-21
-status: draft
+status: ready
 paper: Beckert, W., Smith, H., and Takahashi, Y. (2026). Competition in a Spatially-Differentiated Product Market with Negotiated Prices. Review of Economic Studies, accepted and published online June 2026 (volume and issue not seen). DOI 10.1093/restud/rdag064.
 link: https://doi.org/10.1093/restud/rdag064
 sources_read: the open CEPR Discussion Paper 15379 (first posted October 2020, version 3 of 31 August 2021), main text, conclusion, references and appendices A to C, read as automatically extracted text through an AI helper that returned detailed summaries in several focused passes rather than the raw text, so some table values may be garbled; plus the journal's accepted-paper page for the abstract and bibliographic details. The published REStud article and its online appendix were not read.
