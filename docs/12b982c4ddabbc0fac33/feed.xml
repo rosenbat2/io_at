@@ -13,6 +13,37 @@
     <itunes:category text="Science" />
     <itunes:image href="https://rosenbat2.github.io/io_at/12b982c4ddabbc0fac33/cover.jpg" />
     <item>
+      <title>Can a quality rule raise prices and still help consumers? Chile's generic drugs (Atal, Cuesta &amp; Sæthre, REStud 2026)</title>
+      <description>Chile required generic drugs to prove bioequivalence, and the number of drugs on the market fell by roughly a fifth while average prices rose by about thirteen percent. The authors build and estimate a model of entry, certification and demand, and find that the rule improved welfare anyway, mainly because it resolved consumers' doubts about generic quality.
+
+Paper: Atal, J. P., Cuesta, J. I., and Sæthre, M. (2026). Quality Regulation and Competition: Evidence from Pharmaceutical Markets. Review of Economic Studies, advance article published October 2026 (volume and issue not seen). DOI 10.1093/restud/rdag113.
+
+Link: https://doi.org/10.1093/restud/rdag113
+
+Sources the script was based on: the open NBER Working Paper 30325 (first posted August 2022, revised January 2025), read as automatically extracted text through an AI helper that returned detailed summaries in several focused passes rather than the raw text: the introduction, setting and data, the reduced-form results, the consumer survey, the model and estimates, the equilibrium and welfare results, the counterfactuals, the conclusion, and the adverse-events table in Appendix A. Some of the appendices and the references were not seen, and the helper's summaries of the two versions' layouts were not always consistent about which version a passage came from. Also read the journal's own page for the abstract and the advance-article record. The published REStud article was not read.
+
+Caveats: Every figure comes from the January 2025 working-paper revision and may differ from the published article; the journal page's abstract reports an eighteen percent fall in the number of drugs where the working paper says about twenty or twenty one percent, so the published estimates may have moved. Small inconsistencies in the extracted text are handled with approximate wording, for example the fall in drug counts in small markets appears as thirty percent in the abstract and thirty four percent in the text. The reduced-form design relies on the timing of deadlines being unrelated to market trends, which the authors say they cannot test directly. Product quality is inferred by the model, not observed, and the split between information and consumer aversion depends on model assumptions. Welfare results depend on two assumptions about how to treat aversion to generics and on normalizations for non-bioequivalent drugs. The paper does not measure health outcomes and finds no clear change in adverse events or recalls. Remarks about merger review and antitrust practice are the hosts' commentary, not results in the paper.
+
+AI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.</description>
+      <itunes:summary>Chile required generic drugs to prove bioequivalence, and the number of drugs on the market fell by roughly a fifth while average prices rose by about thirteen percent. The authors build and estimate a model of entry, certification and demand, and find that the rule improved welfare anyway, mainly because it resolved consumers' doubts about generic quality.
+
+Paper: Atal, J. P., Cuesta, J. I., and Sæthre, M. (2026). Quality Regulation and Competition: Evidence from Pharmaceutical Markets. Review of Economic Studies, advance article published October 2026 (volume and issue not seen). DOI 10.1093/restud/rdag113.
+
+Link: https://doi.org/10.1093/restud/rdag113
+
+Sources the script was based on: the open NBER Working Paper 30325 (first posted August 2022, revised January 2025), read as automatically extracted text through an AI helper that returned detailed summaries in several focused passes rather than the raw text: the introduction, setting and data, the reduced-form results, the consumer survey, the model and estimates, the equilibrium and welfare results, the counterfactuals, the conclusion, and the adverse-events table in Appendix A. Some of the appendices and the references were not seen, and the helper's summaries of the two versions' layouts were not always consistent about which version a passage came from. Also read the journal's own page for the abstract and the advance-article record. The published REStud article was not read.
+
+Caveats: Every figure comes from the January 2025 working-paper revision and may differ from the published article; the journal page's abstract reports an eighteen percent fall in the number of drugs where the working paper says about twenty or twenty one percent, so the published estimates may have moved. Small inconsistencies in the extracted text are handled with approximate wording, for example the fall in drug counts in small markets appears as thirty percent in the abstract and thirty four percent in the text. The reduced-form design relies on the timing of deadlines being unrelated to market trends, which the authors say they cannot test directly. Product quality is inferred by the model, not observed, and the split between information and consumer aversion depends on model assumptions. Welfare results depend on two assumptions about how to treat aversion to generics and on normalizations for non-bioequivalent drugs. The paper does not measure health outcomes and finds no clear change in adverse events or recalls. Remarks about merger review and antitrust practice are the hosts' commentary, not results in the paper.
+
+AI-generated: script written by Claude, voices synthesized by Gemini TTS. Check claims against the paper.</itunes:summary>
+      <guid isPermaLink="false">2026-12-28-quality-regulation-generics-chile</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://rosenbat2.github.io/io_at/12b982c4ddabbc0fac33/audio/2026-12-28-quality-regulation-generics-chile.mp3" length="7244501" type="audio/mpeg" />
+      <itunes:duration>905</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Do negotiated prices tame market power? Evidence from UK bricks (Beckert, Smith &amp; Takahashi, REStud 2026)</title>
       <description>In many intermediate-goods markets buyers negotiate prices one project at a time. The authors build and estimate a discrete-choice model of such markets using UK brick transactions, and find that negotiation lowers average markups and merger effects relative to uniform pricing, while making outcomes much more unequal across buyers.
 
