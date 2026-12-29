@@ -1,7 +1,7 @@
 ---
 title: Can a quality rule raise prices and still help consumers? Chile's generic drugs (Atal, Cuesta & Sæthre, REStud 2026)
 date: 2026-12-28
-status: draft
+status: ready
 paper: Atal, J. P., Cuesta, J. I., and Sæthre, M. (2026). Quality Regulation and Competition: Evidence from Pharmaceutical Markets. Review of Economic Studies, advance article published October 2026 (volume and issue not seen). DOI 10.1093/restud/rdag113.
 link: https://doi.org/10.1093/restud/rdag113
 sources_read: the open NBER Working Paper 30325 (first posted August 2022, revised January 2025), read as automatically extracted text through an AI helper that returned detailed summaries in several focused passes rather than the raw text: the introduction, setting and data, the reduced-form results, the consumer survey, the model and estimates, the equilibrium and welfare results, the counterfactuals, the conclusion, and the adverse-events table in Appendix A. Some of the appendices and the references were not seen, and the helper's summaries of the two versions' layouts were not always consistent about which version a passage came from. Also read the journal's own page for the abstract and the advance-article record. The published REStud article was not read.
